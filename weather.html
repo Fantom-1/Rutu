@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Website</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <div class="weather-container">
+        <h1>Weather Information</h1>
+        <button id="get-weather-btn">Get Weather</button>
+        <div id="weather-data">
+            <h2>Location</h2>
+            <p><strong>Latitude:</strong> <span id="latitude"></span></p>
+            <p><strong>Longitude:</strong> <span id="longitude"></span></p>
+            <p><strong>Timezone:</strong> <span id="timezone"></span></p>
+            <h2>Current Weather</h2>
+            <p><strong>Temperature:</strong> <span id="temp"></span>°C</p>
+            <p><strong>Feels Like:</strong> <span id="feels_like"></span>°C</p>
+            <p><strong>Description:</strong> <span id="description"></span></p>
+            <p><strong>Humidity:</strong> <span id="humidity"></span>%</p>
+            <p><strong>Pressure:</strong> <span id="pressure"></span> hPa</p>
+            <p><strong>Wind Speed:</strong> <span id="wind_speed"></span> m/s</p>
+            <p><strong>Cloud Coverage:</strong> <span id="clouds"></span>%</p>
+            <button id="speak-btn">Speak Weather</button>
+        </div>
+    </div>
+    <script src="weather.js"></script>
+</body>
+</html>

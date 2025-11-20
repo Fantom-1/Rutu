@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Chatbot</title>
+  <style>
+    /* Reset some default browser styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #00b7ff, #004c78); /* Light sky blue to light blue */
+      color: #ebe300;
+      text-align: center;
+      padding: 40px;
+    }
+
+    /* Container for the weather logo */
+    .logo-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .logo-container img {
+      width: 120px; /* Adjust width as needed */
+      height: auto;
+    }
+
+    header {
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #F8C471; /* Sunlight yellow for the title */
+    }
+
+    .intro-text {
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .button {
+      padding: 10px 30px;
+      font-size: 1.2rem;
+      background-color: #FF7F50; /* Coral color to represent warmth */
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .button:hover {
+      background-color: #E67E22; /* Darker orange shade for hover */
+    }
+
+    /* Team section positioning */
+    
+    .team {
+  position: fixed;
+  bottom: 20px;
+  left: 20px; /* Positioning to the left side */
+  font-size: 1rem;
+  color: #fff;
+  background-color: rgba(0, 62, 186, 0.6); /* Semi-transparent background */
+  border-radius: 10px; /* Rounded corners */
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Subtle shadow */
+  width: 250px; /* Fixed width */
+  transition: all 0.3s ease; /* Smooth transition */
+}
+
+/* Team header style */
+.team h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+  text-align: center;
+  color: #ffcc00; /* Accent color for the heading */
+  border-bottom: 2px solid #ffea00; /* Border for a professional look */
+  padding-bottom: 5px;
+}
+
+/* Team member list */
+.team ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+/* Team member items with hover effects */
+.team ul li {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 5px 0;
+  text-align: center;
+  transition: transform 0.3s, color 0.3s;
+}
+
+/* Hover effect for each team member */
+.team ul li:hover {
+  transform: translateY(-5px); /* Slight hover lift effect */
+  color: #ff6f61; /* Highlight the name on hover */
+  cursor: pointer;
+}
+
+.top-left-logo {
+      position: fixed;
+      top: 10px;
+      left: 15px;
+      width: 70px;
+      height: auto;
+      z-index: 1000;
+    }
+
+
+    /* Add some responsiveness */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      .intro-text {
+        font-size: 1rem;
+      }
+
+      .button {
+        padding: 8px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="/" title="Home">
+    <img src="https://iiitn.ac.in/logo.png" alt="Small Logo" class="top-left-logo">
+  </a>
+  <!-- Logo section -->
+  <div class="logo-container">
+    <img src="https://i.pinimg.com/originals/77/0b/80/770b805d5c99c7931366c2e84e88f251.png" alt="Weather Logo">
+  </div>
+
+  <!-- Header section with chatbot title and introduction -->
+  <header>
+    <h1>Meet ऋतु</h1>
+    <p class="intro-text">
+      Welcome to Rutu ! This intelligent bot helps you get real-time weather updates, including temperature, wind speed, rain chances, and more! Just ask, and the bot will assist you with all the information you need.
+    </p>
+    <button class="button" onclick="window.location.href='#chatbot'">Start Chatting</button>
+  </header>
+
+  <!-- Chatbot integration section -->
+  <div class="chat-container" id="chatbot">
+    <df-messenger
+      chat-icon="https://i.pinimg.com/originals/77/0b/80/770b805d5c99c7931366c2e84e88f251.png"
+      intent="WELCOME"
+      chat-title="Weather"
+      agent-id="c3ed5194-b575-49ca-9fa3-2d8c500dd1c8"
+      language-code="en"
+    ></df-messenger>
+  </div>
+
+  <!-- Team section with names -->
+<div class="team">
+    <h2>The Team</h2>
+    <ul>
+      <li>Yash Khedekar</li>
+      <li>Prayag Bavadiya</li>
+      <li>Niraj Visave</li>
+      <li>Soham Thakare</li>
+    </ul>
+  </div>
+
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+</body>
+</html>
